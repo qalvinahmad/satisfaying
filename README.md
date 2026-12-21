@@ -13,7 +13,7 @@ A native macOS menu-bar app, plus its landing page.</p>
 
 <p align="center"><img src="assets/promo/promo.gif" width="720" alt="Satisfaying promo"></p>
 
-> This is the public showcase for the project. The source code is in a private repository; see [Source code](#source-code).
+> This is the public showcase for the project. The source code is in a private repository. A full-quality video is in [`assets/promo/promo.mp4`](assets/promo/promo.mp4).
 
 ## About
 
@@ -77,9 +77,7 @@ The switch sounds are community recordings in the open Mechvibes sound-pack form
 
 ## Source code
 
-The source code is kept in a private repository. This screenshot of it on GitHub shows that it exists and who owns it:
-
-<p align="center"><img src="assets/source/private-repo.png" width="760" alt="Private source repository on GitHub"></p>
+The source code is kept in a private repository.
 
 ## Author
 

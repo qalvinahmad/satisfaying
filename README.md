@@ -77,7 +77,9 @@ The switch sounds are community recordings in the open Mechvibes sound-pack form
 
 ## Source code
 
-The source code is kept in a private repository.
+The source code is kept in a private repository. This screenshot of it on GitHub shows that it exists and who owns it:
+
+<p align="center"><img src="assets/source/private-repo.png" width="760" alt="Private source repository on GitHub"></p>
 
 ## Author
 
